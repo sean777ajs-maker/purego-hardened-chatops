@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-11-30T07:31:40.886531614Z",
+  "timestamp": "2026-11-30T21:02:40.664057423Z",
   "lockdown": {
     "state": "BREACH",
     "routes": [
       {
         "url": "https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 0,
-        "latency_ms": 10001,
+        "latency_ms": 10000,
         "tls": "none",
         "error": "Get \"https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
       },
       {
         "url": "https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 287,
+        "latency_ms": 290,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 277,
+        "latency_ms": 444,
         "tls": "TLS 1.3"
       },
       {
@@ -27,33 +27,33 @@
         "status": 0,
         "latency_ms": 10000,
         "tls": "none",
-        "error": "Get \"https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html\": dial tcp 217.216.47.63:443: i/o timeout (Client.Timeout exceeded while awaiting headers)"
+        "error": "Get \"https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
       },
       {
         "url": "https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 0,
-        "latency_ms": 10001,
+        "latency_ms": 10000,
         "tls": "none",
         "error": "Get \"https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
       },
       {
         "url": "https://mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 287,
+        "latency_ms": 289,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 464,
+        "latency_ms": 256,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/api/v1/credentials",
         "status": 0,
-        "latency_ms": 10001,
+        "latency_ms": 10000,
         "tls": "none",
-        "error": "Get \"https://yard.mateflowlabs.com/api/v1/credentials\": dial tcp 217.216.47.63:443: i/o timeout (Client.Timeout exceeded while awaiting headers)"
+        "error": "Get \"https://yard.mateflowlabs.com/api/v1/credentials\": context deadline exceeded (Client.Timeout exceeded while awaiting headers)"
       }
     ],
     "failing_routes": [
@@ -66,14 +66,14 @@
   "storefront": {
     "url": "https://vegasdiscountdepot.com/",
     "status": 200,
-    "latency_ms": 278,
+    "latency_ms": 256,
     "tls": "TLS 1.3",
     "state": "UP"
   },
   "catalog": {
     "url": "https://vegasdiscountdepot.com/catalog.json",
     "status": 200,
-    "latency_ms": 537,
+    "latency_ms": 508,
     "tls": "TLS 1.3",
     "state": "UP",
     "count": 612
