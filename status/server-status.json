@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T21:02:40.664057423Z",
+  "timestamp": "2026-12-01T10:33:27.766134643Z",
   "lockdown": {
     "state": "BREACH",
     "routes": [
@@ -13,13 +13,13 @@
       {
         "url": "https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 290,
+        "latency_ms": 274,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 444,
+        "latency_ms": 353,
         "tls": "TLS 1.3"
       },
       {
@@ -39,13 +39,13 @@
       {
         "url": "https://mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 289,
+        "latency_ms": 273,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 256,
+        "latency_ms": 353,
         "tls": "TLS 1.3"
       },
       {
@@ -66,16 +66,16 @@
   "storefront": {
     "url": "https://vegasdiscountdepot.com/",
     "status": 200,
-    "latency_ms": 256,
+    "latency_ms": 201,
     "tls": "TLS 1.3",
     "state": "UP"
   },
   "catalog": {
     "url": "https://vegasdiscountdepot.com/catalog.json",
     "status": 200,
-    "latency_ms": 508,
+    "latency_ms": 405,
     "tls": "TLS 1.3",
     "state": "UP",
-    "count": 612
+    "count": 606
   }
 }
