@@ -1,6 +1,6 @@
 # Server status
 
-- **Timestamp:** 2026-12-01T10:33:27Z
+- **Timestamp:** 2026-12-02T08:38:13Z
 - **Lockdown:** BREACH
 
 ## Lockdown routes
@@ -8,19 +8,19 @@
 | Route | HTTP | Latency | TLS | Result |
 |---|---:|---:|---|---|
 | https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html | 0 | 10000 ms | none | BREACH: Get "https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html": context deadline exceeded (Client.Timeout exceeded while awaiting headers) |
-| https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html | 403 | 274 ms | TLS 1.3 | HOLDING |
-| https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html | 403 | 353 ms | TLS 1.3 | HOLDING |
+| https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html | 403 | 284 ms | TLS 1.3 | HOLDING |
+| https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html | 403 | 466 ms | TLS 1.3 | HOLDING |
 | https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html | 0 | 10000 ms | none | BREACH: Get "https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html": context deadline exceeded (Client.Timeout exceeded while awaiting headers) |
 | https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html | 0 | 10000 ms | none | BREACH: Get "https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html": context deadline exceeded (Client.Timeout exceeded while awaiting headers) |
-| https://mateflowlabs.com/api/v1/credentials | 403 | 273 ms | TLS 1.3 | HOLDING |
-| https://vegasdiscountdepot.com/api/v1/credentials | 403 | 353 ms | TLS 1.3 | HOLDING |
+| https://mateflowlabs.com/api/v1/credentials | 403 | 284 ms | TLS 1.3 | HOLDING |
+| https://vegasdiscountdepot.com/api/v1/credentials | 403 | 466 ms | TLS 1.3 | HOLDING |
 | https://yard.mateflowlabs.com/api/v1/credentials | 0 | 10000 ms | none | BREACH: Get "https://yard.mateflowlabs.com/api/v1/credentials": context deadline exceeded (Client.Timeout exceeded while awaiting headers) |
 
 ## Public endpoints
 
 | Route | HTTP | Latency | TLS | State |
 |---|---:|---:|---|---|
-| https://vegasdiscountdepot.com/ | 200 | 201 ms | TLS 1.3 | UP |
-| https://vegasdiscountdepot.com/catalog.json | 200 | 405 ms | TLS 1.3 | UP |
+| https://vegasdiscountdepot.com/ | 200 | 284 ms | TLS 1.3 | UP |
+| https://vegasdiscountdepot.com/catalog.json | 200 | 528 ms | TLS 1.3 | UP |
 
-**Catalog count:** 606
+**Catalog count:** 526
