@@ -1,55 +1,55 @@
 {
-  "timestamp": "2026-12-05T16:56:46.46597651Z",
+  "timestamp": "2026-12-05T23:01:55.124760997Z",
   "lockdown": {
     "state": "BREACH",
     "routes": [
       {
         "url": "https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 0,
-        "latency_ms": 76,
+        "latency_ms": 31,
         "tls": "none",
         "error": "Get \"https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html\": dial tcp: lookup hub.mateflowlabs.com on 127.0.0.53:53: no such host"
       },
       {
         "url": "https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 276,
+        "latency_ms": 154,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html",
         "status": 301,
-        "latency_ms": 171,
+        "latency_ms": 117,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 520,
-        "latency_ms": 227,
+        "latency_ms": 187,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 520,
-        "latency_ms": 231,
+        "latency_ms": 214,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 256,
+        "latency_ms": 175,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 299,
+        "latency_ms": 215,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/api/v1/credentials",
         "status": 520,
-        "latency_ms": 229,
+        "latency_ms": 192,
         "tls": "TLS 1.3"
       }
     ],
@@ -64,14 +64,14 @@
   "storefront": {
     "url": "https://vegasdiscountdepot.com/",
     "status": 200,
-    "latency_ms": 400,
+    "latency_ms": 372,
     "tls": "TLS 1.3",
     "state": "UP"
   },
   "catalog": {
     "url": "https://vegasdiscountdepot.com/catalog.json",
     "status": 200,
-    "latency_ms": 469,
+    "latency_ms": 315,
     "tls": "TLS 1.3",
     "state": "UP",
     "count": 837
