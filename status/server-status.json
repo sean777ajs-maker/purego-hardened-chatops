@@ -1,73 +1,70 @@
 {
-  "timestamp": "2026-12-09T20:23:38.585243174Z",
+  "timestamp": "2026-12-10T09:18:22.52706894Z",
   "lockdown": {
-    "state": "BREACH",
+    "state": "HOLDING",
     "routes": [
       {
         "url": "https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
-        "status": 0,
-        "latency_ms": 87,
-        "tls": "none",
-        "error": "Get \"https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html\": dial tcp: lookup hub.mateflowlabs.com on 127.0.0.53:53: no such host"
+        "status": 403,
+        "latency_ms": 231,
+        "tls": "TLS 1.3"
       },
       {
         "url": "https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 216,
+        "latency_ms": 101,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 112,
+        "latency_ms": 94,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 188,
+        "latency_ms": 157,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 148,
+        "latency_ms": 165,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 239,
+        "latency_ms": 127,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 136,
+        "latency_ms": 92,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 201,
+        "latency_ms": 164,
         "tls": "TLS 1.3"
       }
     ],
-    "failing_routes": [
-      "https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html"
-    ]
+    "failing_routes": []
   },
   "storefront": {
     "url": "https://vegasdiscountdepot.com/",
     "status": 403,
-    "latency_ms": 121,
+    "latency_ms": 92,
     "tls": "TLS 1.3",
     "state": "DOWN"
   },
   "catalog": {
     "url": "https://vegasdiscountdepot.com/catalog.json",
     "status": 403,
-    "latency_ms": 131,
+    "latency_ms": 92,
     "tls": "TLS 1.3",
     "state": "DOWN",
     "count": null,
