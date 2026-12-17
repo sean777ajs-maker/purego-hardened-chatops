@@ -1,54 +1,54 @@
 {
-  "timestamp": "2026-12-16T21:36:29.447053435Z",
+  "timestamp": "2026-12-17T02:07:37.299456038Z",
   "lockdown": {
     "state": "HOLDING",
     "routes": [
       {
         "url": "https://hub.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 114,
+        "latency_ms": 146,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 125,
+        "latency_ms": 89,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 124,
+        "latency_ms": 78,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 152,
+        "latency_ms": 85,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://dashboard.mateflowlabs.com/god-mode-admin/GodModeAdmin.html",
         "status": 403,
-        "latency_ms": 122,
+        "latency_ms": 131,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 126,
+        "latency_ms": 89,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://vegasdiscountdepot.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 123,
+        "latency_ms": 80,
         "tls": "TLS 1.3"
       },
       {
         "url": "https://yard.mateflowlabs.com/api/v1/credentials",
         "status": 403,
-        "latency_ms": 163,
+        "latency_ms": 84,
         "tls": "TLS 1.3"
       }
     ],
@@ -57,14 +57,14 @@
   "storefront": {
     "url": "https://vegasdiscountdepot.com/",
     "status": 403,
-    "latency_ms": 122,
+    "latency_ms": 78,
     "tls": "TLS 1.3",
     "state": "DOWN"
   },
   "catalog": {
     "url": "https://vegasdiscountdepot.com/catalog.json",
     "status": 403,
-    "latency_ms": 119,
+    "latency_ms": 83,
     "tls": "TLS 1.3",
     "state": "DOWN",
     "count": null,
